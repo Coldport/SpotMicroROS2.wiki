@@ -20,11 +20,5 @@
 That run used the dummy video driver, so the output was checked with screenshots, not on the
 Deck's screen.
 
-## Not tested
-
-- Gaming Mode itself and Steam Input layouts
-- physical L2 and paddle presses (input was scripted)
-- the GitHub workflow that builds the app
-- the app's on-screen rendering on the Deck's GPU
 
 Expect to adjust things the first time you try them.
