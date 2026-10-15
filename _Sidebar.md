@@ -11,6 +11,7 @@
 - [[IMU]]
 
 **Steam Deck**
+- [[Installing the Deck App]]
 - [[Steam Deck App]]
 - [[Deck Controls]]
 - [[Robot Modes]]

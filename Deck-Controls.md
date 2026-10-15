@@ -6,15 +6,22 @@
 
 | Input | Action |
 |---|---|
-| **L2** | cycle main view: camera → depth → lidar → map |
-| **Start ☰** | settings menu (D-pad ↑↓ select, ←→ change, A toggle) |
+| **R2 / L2** | next / previous view: camera → depth → lidar → map |
+| **Start ☰** | settings menu (D-pad ↑↓ select, ←→ change, A toggle), see [[Steam Deck App]] |
+| **View** | show every control and trick on one screen |
+| **L4 / R4 / L5 / R5** (back grips) | Tune & calibrate screen: auto-tune and servo calibration |
+| **☰ → Connection → Wi-Fi setup over Bluetooth**, A × 2 | put the robot on the Deck's Wi-Fi, connected or not ([details](Steam-Deck-App#wi-fi-setup-over-bluetooth)) |
 | **L1 + R1** held 3 s | start / stop the robot stack ([[Steam Deck App#starting-on-boot]]) |
 | **L3 + R3** held 3 s | **arm / disarm** the gait node ([[Robot Modes]]) |
 | **B** | e-stop: go limp (disarm) |
 | **Y + D-pad ↓** held 1 s | zero the IMU ([[IMU]]) |
 | **Y + D-pad ←** held 1 s | IMU axis calibration ([[IMU]]) |
 
-Keyboard equivalents in the app: Tab/Space = L2, M = menu, arrows and Enter.
+X no longer starts the Bluetooth Wi-Fi setup. It is only a menu row now, so it can't be started
+by accident while you use X for tricks.
+
+Keyboard equivalents in the app (for testing on a PC): Tab/Space = R2, Backspace = L2, M = menu,
+H = controls screen, T = Tune screen, arrows and Enter, X = X, Y/P = Y, Esc quits.
 
 ## Armed, walk mode
 

@@ -4,12 +4,17 @@ SpotMicroROS2 runs a SpotMicro quadruped on a Raspberry Pi 5 with ROS 2 Jazzy. T
 RPLIDAR A2M12, a BNO055 IMU, and either an Intel RealSense D405 or a plain USB webcam. You drive
 it from a Steam Deck app that talks to the robot over MQTT.
 
+![What's on the robot](https://raw.githubusercontent.com/wiki/Coldport/SpotMicroROS2/images/robot_side.png)
+
+**New here?** Set up the robot with [[Setup]], install the app with [[Installing the Deck App]],
+then read [[Steam Deck App]] to learn the screen and the controls.
+
 ![System architecture](https://raw.githubusercontent.com/wiki/Coldport/SpotMicroROS2/images/architecture.png)
 
 ## Pages
 
 **Getting started**
-- [[Setup]]: `setup.sh`, building the workspace, and running GUI scripts over SSH
+- [[Setup]]: installing Ubuntu, ROS 2 and the robot code, step by step
 - [[Bringup and SLAM]]: the sensing stack, the TF tree, odometry and mapping
 - [[Viewing with Foxglove]]: looking at the scan, camera, IMU and map from a browser
 
@@ -19,7 +24,8 @@ it from a Steam Deck app that talks to the robot over MQTT.
 - [[IMU]]: BNO055 wiring, topics, zeroing and axis calibration
 
 **Steam Deck**
-- [[Steam Deck App]]: what the app does, the robot side, starting on boot, and installing it
+- [[Installing the Deck App]]: getting the app onto the Deck and into Steam
+- [[Steam Deck App]]: a tour of the app: views, menus, tuning, Wi-Fi setup, and the robot side
 - [[Deck Controls]]: every button, and the `/spotmicro_deck/joy` mapping
 - [[Robot Modes]]: arming, walking, sentry, servo calibration, stabilisation and tricks
 - [[Maps and Auto Nav]]: saving and loading maps, and walking to a goal

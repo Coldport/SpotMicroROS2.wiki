@@ -15,7 +15,9 @@
 | slam_toolbox never updates past the first scan | Static odom with non-zero travel thresholds. See [[Bringup and SLAM#odometry]]. |
 | Two `deck_bridge`s keep disconnecting | They share a fixed MQTT client id. Run one bridge only. |
 | L1+R1 doesn't start the stack | A `robot.launch.py` is already running. Check `journalctl -u spotmicro-deck -f`. |
-| L2 does nothing in Gaming Mode | Set the game's controller layout to a Gamepad template. |
+| L2 / R2 or the back grips do nothing in Gaming Mode | Set the game's controller layout to a Gamepad template. |
+| App stuck on "Connecting to …" | Wrong address or different Wi-Fi. ☰ → Connection → Wi-Fi setup over Bluetooth (A twice), see [[Installing the Deck App#problems]]. |
+| Bluetooth setup: "No SpotMicro found" | A new Deck can only pair in the robot's first 10 minutes after boot, or while it has no Wi-Fi. Reboot the robot and retry. |
 | Video stutters | Use 5 GHz Wi-Fi, lower `video_max_fps` / `jpeg_quality`, or turn off Wi-Fi power saving on the Deck. |
 | No robot mic audio | The bridge user needs the `audio` group. Run `setup.sh` again so the service unit gets `SupplementaryGroups=audio`. |
 | "Shut down robot" is refused | The robot is armed. Disarm with L3+R3 first. |
