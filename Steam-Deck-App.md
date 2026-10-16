@@ -211,10 +211,10 @@ What happens:
 - The app finds the robot by its Bluetooth name (`SpotMicro`) and pairs without a PIN.
 - The robot reports its current Wi-Fi network and IP.
 - **Same network as the Deck:** the app uses that IP. If it was already connected, you just get a
-  ✓ toast and nothing restarts.
+  ✓ toast and nothing changes.
 - **Different network:** the app sends the Deck's network name and password. These come from
   NetworkManager, or from `~/.config/spotmicro-deck/wifi` (SSID on line 1, password on line 2).
-  The robot joins it, the app saves its new IP, and restarts on it. If the robot was connected and
+  The robot joins it, and the app saves its new IP and reconnects to it (the app keeps running). If the robot was connected and
   armed, it goes limp when the old connection drops.
 
 On the robot, `spotmicro-wifi-provision.service` runs `spot_micro_deck/wifi_provision.py` as root

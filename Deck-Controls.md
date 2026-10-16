@@ -11,6 +11,7 @@
 | **View** | show every control and trick on one screen |
 | **L4 / R4 / L5 / R5** (back grips) | Tune & calibrate screen: auto-tune and servo calibration |
 | **☰ → Connection → Wi-Fi setup over Bluetooth**, A × 2 | put the robot on the Deck's Wi-Fi, connected or not ([details](Steam-Deck-App#wi-fi-setup-over-bluetooth)) |
+| **☰ → App → Exit app**, A × 2 | close the app and return to Steam (the robot stays on and stops moving) |
 | **L1 + R1** held 3 s | start / stop the robot stack ([[Steam Deck App#starting-on-boot]]) |
 | **L3 + R3** held 3 s | **arm / disarm** the gait node ([[Robot Modes]]) |
 | **B** | e-stop: go limp (disarm) |

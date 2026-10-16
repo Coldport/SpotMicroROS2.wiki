@@ -138,7 +138,8 @@ The app looks for the robot address in this order:
 
 Other options: `--port`, `--user` / `--password` (if the broker has a password, see
 [Security](Steam-Deck-App#security)), `--prefix`, `--windowed`. `--demo-nav` shows the auto-nav
-view with a simulated robot, without connecting to anything.
+view with a simulated robot, without connecting to anything. `--bt-setup` starts Wi-Fi setup over Bluetooth at launch, which is
+handy for testing it from a terminal.
 
 ## Taking screenshots
 
